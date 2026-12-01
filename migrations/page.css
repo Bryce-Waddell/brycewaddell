@@ -1,11 +1,8 @@
 /* The public Migrations page, in brycewaddell.com's parchment and war-red. The map stage keeps its own dark
    palette; its rules are copied from Kinfold's styles.css by build_showcase.py and appended below. */
-@font-face{font-family:'EB Garamond';font-style:normal;font-weight:400;font-display:swap;src:url('../fonts/ebgaramond-400-latin.woff2') format('woff2')}
-@font-face{font-family:'EB Garamond';font-style:italic;font-weight:400;font-display:swap;src:url('../fonts/ebgaramond-400i-latin.woff2') format('woff2')}
-@font-face{font-family:'EB Garamond';font-style:normal;font-weight:500;font-display:swap;src:url('../fonts/ebgaramond-500-latin.woff2') format('woff2')}
-@font-face{font-family:'EB Garamond';font-style:normal;font-weight:600;font-display:swap;src:url('../fonts/ebgaramond-600-latin.woff2') format('woff2')}
-@font-face{font-family:'Cinzel';font-style:normal;font-weight:600;font-display:swap;src:url('../fonts/cinzel-600-latin.woff2') format('woff2')}
-@font-face{font-family:'Cinzel';font-style:normal;font-weight:700;font-display:swap;src:url('../fonts/cinzel-700-latin.woff2') format('woff2')}
+@font-face{font-family:'EB Garamond';font-style:normal;font-weight:400 800;font-display:swap;src:url('../fonts/ebgaramond-latin.woff2') format('woff2')}
+@font-face{font-family:'EB Garamond';font-style:italic;font-weight:400;font-display:swap;src:url('../fonts/ebgaramond-italic-latin.woff2') format('woff2')}
+@font-face{font-family:'Cinzel';font-style:normal;font-weight:400 900;font-display:swap;src:url('../fonts/cinzel-latin.woff2') format('woff2')}
 
 :root {
   --paper: #f5eede; --surface: #fbf6ea; --ink: #221c14; --ink-2: #5c4f3d; --ink-3: #8a7a62;
